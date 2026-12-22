@@ -1,0 +1,411 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Skills Radar</title>
+    <link>https://skills.on-tap.xyz</link>
+    <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
+    <language>ko</language>
+    <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 22 Dec 2026 10:15:52 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · gemini-api</title>
+      <link>https://github.com/google/skills/commit/50f46fa074ee77168d1d3ea8b01bc859b33a95be</link>
+      <guid isPermaLink="false">skills-radar:a87b86b25ca6</guid>
+      <pubDate>Mon, 21 Dec 2026 21:55:24 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/gemini-api/SKILL.md — chore: Update gemini-api skill to default to gemini-helium (v1.0.8)</description>
+    </item>
+    <item>
+      <title>[UPDATED] mvanhorn/last30days-skill · last30days</title>
+      <link>https://github.com/mvanhorn/last30days-skill/commit/d95277f2d684b4004383158cd71772e82dfd5cdb</link>
+      <guid isPermaLink="false">skills-radar:eb8579c94346</guid>
+      <pubDate>Mon, 21 Dec 2026 14:21:05 +0000</pubDate>
+      <category>research</category>
+      <description>skills/last30days/SKILL.md — chore(release): bump version to 5.1.2 (#2006)</description>
+    </item>
+    <item>
+      <title>[UPDATED] mvanhorn/last30days-skill · last30days</title>
+      <link>https://github.com/mvanhorn/last30days-skill/commit/efda968391308b2a9427433f9559650de0661f72</link>
+      <guid isPermaLink="false">skills-radar:b18791fb2b9f</guid>
+      <pubDate>Mon, 21 Dec 2026 13:16:15 +0000</pubDate>
+      <category>research</category>
+      <description>skills/last30days/SKILL.md — chore(release): bump version to 5.1.1 (#2005)</description>
+    </item>
+    <item>
+      <title>[ADDED] google-gemini/demolab · research-visuals</title>
+      <link>https://github.com/google-gemini/demolab/commit/5fea8df7114d443f147665f2c9917889361c1444</link>
+      <guid isPermaLink="false">skills-radar:46f1c0e0181a</guid>
+      <pubDate>Mon, 21 Dec 2026 08:51:43 +0000</pubDate>
+      <category>official</category>
+      <description>skills/research-visuals/SKILL.md — Merge pull request #10 from google-gemini/add-research-visuals</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/commit/772ddef05eaca885ea74a24eb3ff56c96a200a3b</link>
+      <guid isPermaLink="false">skills-radar:9a1d108c0372</guid>
+      <pubDate>Sat, 19 Dec 2026 23:47:45 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/humanizer/SKILL.md — Merge pull request #394 from blader/release-v5.0.2</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/commit/772ddef05eaca885ea74a24eb3ff56c96a200a3b</link>
+      <guid isPermaLink="false">skills-radar:c3aa8e99c5d2</guid>
+      <pubDate>Sat, 19 Dec 2026 23:47:45 +0000</pubDate>
+      <category>engineering</category>
+      <description>SKILL.md — Merge pull request #394 from blader/release-v5.0.2</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/commit/0c6cec54e991838dec02f94cb796f219489ecaab</link>
+      <guid isPermaLink="false">skills-radar:e6b5b1e191bd</guid>
+      <pubDate>Sat, 19 Dec 2026 23:47:07 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/humanizer/SKILL.md — Release Humanizer 5.0.2</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/commit/0c6cec54e991838dec02f94cb796f219489ecaab</link>
+      <guid isPermaLink="false">skills-radar:e412e3041cf9</guid>
+      <pubDate>Sat, 19 Dec 2026 23:47:07 +0000</pubDate>
+      <category>engineering</category>
+      <description>SKILL.md — Release Humanizer 5.0.2</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/commit/f71fb82485eea4b8c4ba046d18578fe780f5fc04</link>
+      <guid isPermaLink="false">skills-radar:38826d07c13f</guid>
+      <pubDate>Sat, 19 Dec 2026 22:56:28 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/humanizer/SKILL.md — Merge pull request #392 from blader/release-v5.0.1</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/commit/f71fb82485eea4b8c4ba046d18578fe780f5fc04</link>
+      <guid isPermaLink="false">skills-radar:30d3db2c7472</guid>
+      <pubDate>Sat, 19 Dec 2026 22:56:28 +0000</pubDate>
+      <category>engineering</category>
+      <description>SKILL.md — Merge pull request #392 from blader/release-v5.0.1</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · iam-helper-for-code-aware-access</title>
+      <link>https://github.com/google/skills/commit/4f45609398939b38c39045e4c1d0a184b99838ac</link>
+      <guid isPermaLink="false">skills-radar:50b33634a722</guid>
+      <pubDate>Sat, 19 Dec 2026 00:08:15 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/iam-helper-for-code-aware-access/SKILL.md — No public description</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · google-ads-ios-app-promotion-developer</title>
+      <link>https://github.com/google/skills/commit/b60d7c7355ec16a93766b7f66c6bbc104b62f859</link>
+      <guid isPermaLink="false">skills-radar:60353dfaccb4</guid>
+      <pubDate>Fri, 18 Dec 2026 22:50:07 +0000</pubDate>
+      <category>official</category>
+      <description>skills/ads/google-ads-ios-app-promotion-developer/SKILL.md — Rename ios-app-growth-developer skill to google-ads-ios-app-promotion-developer.</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · api-gateway-troubleshooting</title>
+      <link>https://github.com/google/skills/commit/97e364b0c4c4d8dd6e5e6f22fc6091fc29e21dde</link>
+      <guid isPermaLink="false">skills-radar:8b8f8069b14a</guid>
+      <pubDate>Fri, 18 Dec 2026 18:39:01 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/api-gateway-troubleshooting/SKILL.md — Follow security scheme $ref entries in the API Gateway OpenAPI validator.</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · api-gateway-openapi-spec-authoring</title>
+      <link>https://github.com/google/skills/commit/97e364b0c4c4d8dd6e5e6f22fc6091fc29e21dde</link>
+      <guid isPermaLink="false">skills-radar:419a52b6ef39</guid>
+      <pubDate>Fri, 18 Dec 2026 18:39:01 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/api-gateway-openapi-spec-authoring/SKILL.md — Follow security scheme $ref entries in the API Gateway OpenAPI validator.</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · api-gateway-mcp-server</title>
+      <link>https://github.com/google/skills/commit/97e364b0c4c4d8dd6e5e6f22fc6091fc29e21dde</link>
+      <guid isPermaLink="false">skills-radar:1b5f4d1d4bb6</guid>
+      <pubDate>Fri, 18 Dec 2026 18:39:01 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/api-gateway-mcp-server/SKILL.md — Follow security scheme $ref entries in the API Gateway OpenAPI validator.</description>
+    </item>
+    <item>
+      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-dev</title>
+      <link>https://github.com/google-gemini/gemini-skills/commit/f4f25e3c8b55af599231b0a00f97dfd56d031cb2</link>
+      <guid isPermaLink="false">skills-radar:e50c855e6e32</guid>
+      <pubDate>Fri, 18 Dec 2026 16:38:38 +0000</pubDate>
+      <category>official</category>
+      <description>skills/gemini-api-dev/SKILL.md — feat: add gemini-helium to skills</description>
+    </item>
+    <item>
+      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-cli</title>
+      <link>https://github.com/google-gemini/gemini-skills/commit/f4f25e3c8b55af599231b0a00f97dfd56d031cb2</link>
+      <guid isPermaLink="false">skills-radar:21654c1d3767</guid>
+      <pubDate>Fri, 18 Dec 2026 16:38:38 +0000</pubDate>
+      <category>official</category>
+      <description>skills/gemini-api-cli/SKILL.md — feat: add gemini-helium to skills</description>
+    </item>
+    <item>
+      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-cli</title>
+      <link>https://github.com/google-gemini/gemini-skills/commit/5c22a93505d9e0722aad88fda71401067b39b8e4</link>
+      <guid isPermaLink="false">skills-radar:f334ca832df2</guid>
+      <pubDate>Fri, 18 Dec 2026 08:43:58 +0000</pubDate>
+      <category>official</category>
+      <description>skills/gemini-api-cli/SKILL.md — Merge pull request #123 from google-gemini/fix/gemini-api-cli-v0.8.0</description>
+    </item>
+    <item>
+      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-cli</title>
+      <link>https://github.com/google-gemini/gemini-skills/commit/2717ae15dac91754e2a08c97ea09382f27db3821</link>
+      <guid isPermaLink="false">skills-radar:2fc80441be98</guid>
+      <pubDate>Fri, 18 Dec 2026 04:37:12 +0000</pubDate>
+      <category>official</category>
+      <description>skills/gemini-api-cli/SKILL.md — fix(gemini-api-cli): align SKILL.md with gemini-api v0.8.0</description>
+    </item>
+    <item>
+      <title>[ADDED] google-gemini/demolab · research-visuals</title>
+      <link>https://github.com/google-gemini/demolab/commit/01886bff281fadf0a36313f3143607b8ac2ae78c</link>
+      <guid isPermaLink="false">skills-radar:afce5d77fe9f</guid>
+      <pubDate>Fri, 18 Dec 2026 03:54:43 +0000</pubDate>
+      <category>official</category>
+      <description>skills/research-visuals/SKILL.md — feat: add research-visuals skill</description>
+    </item>
+    <item>
+      <title>[UPDATED] google-gemini/gemini-skills · gemini-embeddings-rag</title>
+      <link>https://github.com/google-gemini/gemini-skills/commit/32f0a3c7d56e1fe5f72e6b8205d6f00ec5c34212</link>
+      <guid isPermaLink="false">skills-radar:a099d428218d</guid>
+      <pubDate>Thu, 17 Dec 2026 10:10:23 +0000</pubDate>
+      <category>official</category>
+      <description>skills/gemini-embeddings-rag/SKILL.md — Merge pull request #119 from google-gemini/fix/embeddings-rag-yaml</description>
+    </item>
+    <item>
+      <title>[UPDATED] google-gemini/gemini-skills · gemini-embeddings-rag</title>
+      <link>https://github.com/google-gemini/gemini-skills/commit/e1075315eac358c3184206e02571cb99fc4d3c95</link>
+      <guid isPermaLink="false">skills-radar:9ca15a2a0810</guid>
+      <pubDate>Thu, 17 Dec 2026 10:01:44 +0000</pubDate>
+      <category>official</category>
+      <description>skills/gemini-embeddings-rag/SKILL.md — fix(gemini-embeddings-rag): quote YAML frontmatter description</description>
+    </item>
+    <item>
+      <title>[UPDATED] obra/superpowers · subagent-driven-development</title>
+      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
+      <guid isPermaLink="false">skills-radar:f5e90b7ef983</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/subagent-driven-development/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
+    </item>
+    <item>
+      <title>[UPDATED] obra/superpowers · requesting-code-review</title>
+      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
+      <guid isPermaLink="false">skills-radar:dffd37538c71</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/requesting-code-review/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
+    </item>
+    <item>
+      <title>[UPDATED] obra/superpowers · finishing-a-development-branch</title>
+      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
+      <guid isPermaLink="false">skills-radar:15a445ce951a</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/finishing-a-development-branch/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
+    </item>
+    <item>
+      <title>[UPDATED] obra/superpowers · executing-plans</title>
+      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
+      <guid isPermaLink="false">skills-radar:d391b611bc19</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/executing-plans/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
+    </item>
+    <item>
+      <title>[UPDATED] obra/superpowers · diagnosing-superpowers</title>
+      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
+      <guid isPermaLink="false">skills-radar:0dcfef532b28</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/diagnosing-superpowers/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
+    </item>
+    <item>
+      <title>[UPDATED] obra/superpowers · brainstorming</title>
+      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
+      <guid isPermaLink="false">skills-radar:e5493c7aff02</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/brainstorming/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
+    </item>
+    <item>
+      <title>[UPDATED] microsoft/skills · microsoft-foundry</title>
+      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
+      <guid isPermaLink="false">skills-radar:71e1edd38489</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
+      <category>official</category>
+      <description>.github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
+    </item>
+    <item>
+      <title>[UPDATED] microsoft/skills · azure-prepare</title>
+      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
+      <guid isPermaLink="false">skills-radar:cdc5e017938b</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
+      <category>official</category>
+      <description>.github/plugins/azure-skills/skills/azure-prepare/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
+    </item>
+    <item>
+      <title>[ADDED] microsoft/skills · azure-appservice-deploy</title>
+      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
+      <guid isPermaLink="false">skills-radar:936be2785489</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
+      <category>official</category>
+      <description>.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
+    </item>
+    <item>
+      <title>[UPDATED] microsoft/skills · azure-app-onboard</title>
+      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
+      <guid isPermaLink="false">skills-radar:577b05b34e8d</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
+      <category>official</category>
+      <description>.github/plugins/azure-skills/skills/azure-app-onboard/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
+    </item>
+    <item>
+      <title>[UPDATED] microsoft/skills · azure-app-onboard-prereq</title>
+      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
+      <guid isPermaLink="false">skills-radar:53ce2cd03264</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
+      <category>official</category>
+      <description>.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
+    </item>
+    <item>
+      <title>[UPDATED] microsoft/skills · azure-ai</title>
+      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
+      <guid isPermaLink="false">skills-radar:4fed29492999</guid>
+      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
+      <category>official</category>
+      <description>.github/plugins/azure-skills/skills/azure-ai/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
+    </item>
+    <item>
+      <title>[ADDED] google-gemini/demolab · nano-banana-parallax</title>
+      <link>https://github.com/google-gemini/demolab/commit/482f4ef68d6faf4daca4443aca7a63d073f8f21d</link>
+      <guid isPermaLink="false">skills-radar:f4e228cb838c</guid>
+      <pubDate>Tue, 08 Dec 2026 16:46:51 +0000</pubDate>
+      <category>official</category>
+      <description>skills/nano-banana-parallax/SKILL.md — Merge pull request #5 from google-gemini/add-nano-banana-parallax</description>
+    </item>
+    <item>
+      <title>[ADDED] google-gemini/demolab · nano-banana-parallax</title>
+      <link>https://github.com/google-gemini/demolab/commit/27dc19876c1fef740fbb01ca9b58ac01a5c2c75f</link>
+      <guid isPermaLink="false">skills-radar:fcb403362ef3</guid>
+      <pubDate>Tue, 08 Dec 2026 16:39:55 +0000</pubDate>
+      <category>official</category>
+      <description>skills/nano-banana-parallax/SKILL.md — feat: add nano-banana-parallax skill</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · claude-api</title>
+      <link>https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0</link>
+      <guid isPermaLink="false">skills-radar:f7eaeaa5c8fd</guid>
+      <pubDate>Fri, 04 Dec 2026 17:28:56 +0000</pubDate>
+      <category>official</category>
+      <description>skills/claude-api/SKILL.md — Update claude-api skill: harness audit, vision, and SDK examples (#2335)</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · claude-api</title>
+      <link>https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6</link>
+      <guid isPermaLink="false">skills-radar:f8579c760a68</guid>
+      <pubDate>Tue, 01 Dec 2026 23:11:23 +0000</pubDate>
+      <category>official</category>
+      <description>skills/claude-api/SKILL.md — Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides (#2327)</description>
+    </item>
+    <item>
+      <title>[ADDED] google-gemini/demolab · deep-research</title>
+      <link>https://github.com/google-gemini/demolab/commit/6a5e364114af46a31afd64f833a41e3d83271da6</link>
+      <guid isPermaLink="false">skills-radar:9f92f576be20</guid>
+      <pubDate>Fri, 27 Nov 2026 13:47:30 +0000</pubDate>
+      <category>official</category>
+      <description>skills/deep-research/SKILL.md — Merge pull request #2 from google-gemini/add-deep-research</description>
+    </item>
+    <item>
+      <title>[ADDED] google-gemini/demolab · deep-research</title>
+      <link>https://github.com/google-gemini/demolab/commit/199811528de7dab339492ea05036cccbd73e27de</link>
+      <guid isPermaLink="false">skills-radar:755d86c660fa</guid>
+      <pubDate>Fri, 27 Nov 2026 13:33:34 +0000</pubDate>
+      <category>official</category>
+      <description>skills/deep-research/SKILL.md — feat: add deep-research skill</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · pptx</title>
+      <link>https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba</link>
+      <guid isPermaLink="false">skills-radar:f8e5f5e8bfd7</guid>
+      <pubDate>Mon, 16 Nov 2026 14:22:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/pptx/SKILL.md — Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.py and soffice.py fixes (#2221)</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · docx</title>
+      <link>https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba</link>
+      <guid isPermaLink="false">skills-radar:1f4c81c52df3</guid>
+      <pubDate>Mon, 16 Nov 2026 14:22:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/docx/SKILL.md — Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.py and soffice.py fixes (#2221)</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · pptx</title>
+      <link>https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064</link>
+      <guid isPermaLink="false">skills-radar:f8eba41b548e</guid>
+      <pubDate>Sat, 14 Nov 2026 15:16:42 +0000</pubDate>
+      <category>official</category>
+      <description>skills/pptx/SKILL.md — Update docx, pptx, xlsx, and pdf skills (#2217)</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · docx</title>
+      <link>https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064</link>
+      <guid isPermaLink="false">skills-radar:19132ffaf3e5</guid>
+      <pubDate>Sat, 14 Nov 2026 15:16:42 +0000</pubDate>
+      <category>official</category>
+      <description>skills/docx/SKILL.md — Update docx, pptx, xlsx, and pdf skills (#2217)</description>
+    </item>
+    <item>
+      <title>[ADDED] JetBrains/skills · dataverse</title>
+      <link>https://github.com/JetBrains/skills/commit/3f53782dec7b5424bf6e8efbb90a46ee26f31798</link>
+      <guid isPermaLink="false">skills-radar:be9c6a99a040</guid>
+      <pubDate>Wed, 21 Oct 2026 19:05:25 +0000</pubDate>
+      <category>official</category>
+      <description>dataverse/SKILL.md — Merge pull request #25 from arorashivam96/add-microsoft-dataverse-skills</description>
+    </item>
+    <item>
+      <title>[UPDATED] JetBrains/skills · dataverse</title>
+      <link>https://github.com/JetBrains/skills/commit/235c976c0688dee7e0d1e6ab58c4d3d71bfe789d</link>
+      <guid isPermaLink="false">skills-radar:09f8f4593456</guid>
+      <pubDate>Fri, 09 Oct 2026 23:03:25 +0000</pubDate>
+      <category>official</category>
+      <description>dataverse/SKILL.md — docs: update JetBrains tile telemetry to agent/&lt;host&gt; suffix</description>
+    </item>
+    <item>
+      <title>[UPDATED] JetBrains/skills · dataverse</title>
+      <link>https://github.com/JetBrains/skills/commit/57b65f7a1f5760dc320c47eeb2f4304ddc389daa</link>
+      <guid isPermaLink="false">skills-radar:c072c8d15cd5</guid>
+      <pubDate>Fri, 09 Oct 2026 19:42:40 +0000</pubDate>
+      <category>official</category>
+      <description>dataverse/SKILL.md — Drop bundled auth.py + enable-mcp-client.py from tile (dv-connect fetches them from canonical at connect-time)</description>
+    </item>
+    <item>
+      <title>[UPDATED] JetBrains/skills · dataverse</title>
+      <link>https://github.com/JetBrains/skills/commit/85940b12532f7f3d2ca8aed9d01c4d1a4aa9ebe7</link>
+      <guid isPermaLink="false">skills-radar:72283a97d9fc</guid>
+      <pubDate>Fri, 09 Oct 2026 19:19:33 +0000</pubDate>
+      <category>official</category>
+      <description>dataverse/SKILL.md — Add Raj's domain to trigger (plugins/custom-API/.NET/IOrganizationService) so Dataverse .NET prompts unpack too</description>
+    </item>
+    <item>
+      <title>[UPDATED] JetBrains/skills · dataverse</title>
+      <link>https://github.com/JetBrains/skills/commit/bb0ede58dd4fd6af9fe140068b853ef906d2cab4</link>
+      <guid isPermaLink="false">skills-radar:02f9e2ad29b1</guid>
+      <pubDate>Fri, 09 Oct 2026 19:15:44 +0000</pubDate>
+      <category>official</category>
+      <description>dataverse/SKILL.md — Surface analytics/notebook/Python-SDK in trigger (persona coverage: Priya Jupyter use case)</description>
+    </item>
+    <item>
+      <title>[UPDATED] JetBrains/skills · dataverse</title>
+      <link>https://github.com/JetBrains/skills/commit/49aed7d78756e5ecf63d72d927733093ad15bd5e</link>
+      <guid isPermaLink="false">skills-radar:83219fa2087d</guid>
+      <pubDate>Fri, 09 Oct 2026 18:01:41 +0000</pubDate>
+      <category>official</category>
+      <description>dataverse/SKILL.md — Broaden activation trigger (data/env requests, not just 'connect') + global -g install</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "google-gemini-demolab",
+    "repo": "google-gemini/demolab",
+    "branch": "main",
+    "category": "official",
+    "license_note": "Apache-2.0",
+    "enabled": true
+  },
+  {
+    "id": "google-gemini-skills",
+    "repo": "google-gemini/gemini-skills",
+    "branch": "main",
+    "category": "official",
+    "license_note": "Apache-2.0",
+    "enabled": true
+  },
+  {
+    "id": "google-skills",
+    "repo": "google/skills",
+    "branch": "main",
+    "category": "official",
+    "license_note": "Apache-2.0",
+    "enabled": true
+  },
+  {
+    "id": "anthropics-skills",
+    "repo": "anthropics/skills",
+    "branch": "main",
+    "category": "official",
+    "license_note": "See repo LICENSE",
+    "enabled": true
+  },
+  {
+    "id": "microsoft-skills",
+    "repo": "microsoft/skills",
+    "branch": "main",
+    "category": "official",
+    "license_note": "MIT",
+    "enabled": true
+  },
+  {
+    "id": "jetbrains-skills",
+    "repo": "JetBrains/skills",
+    "branch": "main",
+    "category": "official",
+    "license_note": "See repo LICENSE",
+    "enabled": true
+  },
+  {
+    "id": "cloudflare-security-audit-skill",
+    "repo": "cloudflare/security-audit-skill",
+    "branch": "main",
+    "category": "security",
+    "license_note": "MIT",
+    "enabled": true
+  },
+  {
+    "id": "obra-superpowers",
+    "repo": "obra/superpowers",
+    "branch": "main",
+    "category": "engineering",
+    "license_note": "MIT",
+    "enabled": true
+  },
+  {
+    "id": "addyosmani-agent-skills",
+    "repo": "addyosmani/agent-skills",
+    "branch": "main",
+    "category": "engineering",
+    "license_note": "MIT",
+    "enabled": true
+  },
+  {
+    "id": "blader-humanizer",
+    "repo": "blader/humanizer",
+    "branch": "main",
+    "category": "engineering",
+    "license_note": "MIT",
+    "enabled": true
+  },
+  {
+    "id": "mvanhorn-last30days-skill",
+    "repo": "mvanhorn/last30days-skill",
+    "branch": "main",
+    "category": "research",
+    "license_note": "MIT",
+    "enabled": true
+  },
+  {
+    "id": "heilcheng-awesome-agent-skills",
+    "repo": "heilcheng/awesome-agent-skills",
+    "branch": "main",
+    "category": "directory",
+    "license_note": "MIT",
+    "enabled": true
+  }
+]
