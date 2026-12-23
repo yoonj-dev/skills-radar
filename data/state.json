@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-22T10:15:52Z",
+  "last_checked": "2026-12-23T05:03:36Z",
   "repos": {
     "addyosmani-agent-skills": {
       "repo": "addyosmani/agent-skills",
       "branch": "main",
       "category": "engineering",
       "license_note": "MIT",
-      "last_checked": "2026-12-22T10:15:52Z",
-      "last_updated": "2026-12-19T18:46:24Z",
-      "head_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "last_checked": "2026-12-23T05:03:36Z",
+      "last_updated": "2026-12-22T22:03:08Z",
+      "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
       "status": "ok",
       "error": null,
       "skills": {
@@ -20,10 +20,10 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/api-and-interface-design/SKILL.md": {
-          "sha": "ce58d72ed0ee6568400f36564c94becfaeede717",
+          "sha": "570ab9b81946b77ec6946d0793cf79174a93fd1f",
           "name": "api-and-interface-design",
           "description": "Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-22T22:03:08Z"
         },
         "skills/browser-testing-with-devtools/SKILL.md": {
           "sha": "2603f1b55e40d007fdd5cd4be2c1356497abda65",
@@ -68,10 +68,10 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/deprecation-and-migration/SKILL.md": {
-          "sha": "217ce3ea83dc3e97eb4eab392e35fad6f80135eb",
+          "sha": "ac1e80383829f741b2f50b1f643ef799a5cb98f2",
           "name": "deprecation-and-migration",
           "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expan…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-22T22:03:08Z"
         },
         "skills/documentation-and-adrs/SKILL.md": {
           "sha": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
@@ -152,16 +152,16 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/spec-driven-development/SKILL.md": {
-          "sha": "b96b9f757adcff8c71ab9da3bce638791763a8fa",
+          "sha": "f2388adb6343a5fce6d634510b4d7d1190f6ac8c",
           "name": "spec-driven-development",
           "description": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exis…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-22T22:03:08Z"
         },
         "skills/test-driven-development/SKILL.md": {
-          "sha": "aa28050a4533a06fdd02e50102649705878e0b24",
+          "sha": "1c0ff2efc21f4a9bd91c17ae45ee669787235826",
           "name": "test-driven-development",
           "description": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing function…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-22T22:03:08Z"
         },
         "skills/using-agent-skills/SKILL.md": {
           "sha": "30e644445003bb0a73cd38965ca8f11166333734",
@@ -176,9 +176,9 @@
       "branch": "main",
       "category": "official",
       "license_note": "See repo LICENSE",
-      "last_checked": "2026-12-22T10:15:52Z",
-      "last_updated": "2026-12-04T17:28:56Z",
-      "head_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "last_checked": "2026-12-23T05:03:36Z",
+      "last_updated": "2026-12-22T19:49:57Z",
+      "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "status": "ok",
       "error": null,
       "skills": {
@@ -207,10 +207,10 @@
           "last_updated": "2026-12-04T17:28:56Z"
         },
         "skills/claude-api/SKILL.md": {
-          "sha": "7b446b48691ed450680cb45b3f48a53e40f037b4",
+          "sha": "d3ad2abe9e3af8057413b88224e3f25460f76640",
           "name": "claude-api",
           "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: th…",
-          "last_updated": "2026-12-04T17:28:56Z"
+          "last_updated": "2026-12-22T19:49:57Z"
         },
         "skills/discernment-nudge/SKILL.md": {
           "sha": "49ebbcad692ffdf70e518087468609a5c4ab9e22",
@@ -445,17 +445,17 @@
       "branch": "main",
       "category": "official",
       "license_note": "Apache-2.0",
-      "last_checked": "2026-12-22T10:15:52Z",
-      "last_updated": "2026-12-21T21:55:24Z",
-      "head_sha": "50f46fa074ee77168d1d3ea8b01bc859b33a95be",
+      "last_checked": "2026-12-23T05:03:36Z",
+      "last_updated": "2026-12-23T02:02:41Z",
+      "head_sha": "1e081a7ac3b3b7dcc75d368f6bdef2eb1ffebc89",
       "status": "ok",
       "error": null,
       "skills": {
         "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md": {
-          "sha": "53b7194400aafcd9ee15fc99ca029ffa85204417",
+          "sha": "7dc7d1d3d57ae0cd278e33b05a8a033289f5bbd2",
           "name": "finding-google-skills",
           "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md": {
           "sha": "834a99f234c7c6d38065a7267f416eca1e9e2229",
@@ -482,16 +482,16 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md": {
-          "sha": "53b7194400aafcd9ee15fc99ca029ffa85204417",
+          "sha": "7dc7d1d3d57ae0cd278e33b05a8a033289f5bbd2",
           "name": "finding-google-skills",
           "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md": {
-          "sha": "53b7194400aafcd9ee15fc99ca029ffa85204417",
+          "sha": "7dc7d1d3d57ae0cd278e33b05a8a033289f5bbd2",
           "name": "finding-google-skills",
           "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/ads/data-manager-api-audience-ingestion/SKILL.md": {
           "sha": "2c6f4a873f8916a6a374008737504563fc18b65a",
@@ -1802,28 +1802,34 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/mldiagnostics-byo-profile/SKILL.md": {
-          "sha": "f654ec1ff767a13ad6ca1438724cacae5cf6499e",
+          "sha": "4d65e2dc5f96bacbdd45f11031911afc4b3afa92",
           "name": "mldiagnostics-byo-profile",
-          "description": "Imports existing standalone XProf .xplane.pb traces from Cloud Storage or local disk into managed Cloud XProf as read-only Bring-Your-Own-Profile MachineLearningRuns (list_existing_sessions_only=true) using gcloud alpha mldiagnostics. Use when viewing existin…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "description": "Opens and imports existing standalone XProf .xplane.pb trace files from Cloud Storage (GCS) or local disk into managed Cloud XProf as Bring-Your-Own-Profile (BYO) runs using gcloud alpha mldiagnostics. Use when viewing offline TPU or GPU .xplane.pb traces in…",
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/cloud/mldiagnostics-infra-setup/SKILL.md": {
-          "sha": "10efcc461534bfe818877598d38acdc4778cb892",
+          "sha": "303e38d15897fcb7fd1a34e7fea2a1e622f1272c",
           "name": "mldiagnostics-infra-setup",
-          "description": "Audits and sets up Google Cloud ML Diagnostics project and cluster infrastructure: Cluster Director API enablement, least-privilege IAM roles, Cloud Logging _Default Observability Analytics (Log Analytics), multi-orchestrator daemon deployment on GKE Standard…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "description": "Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU training workloads on GKE Standard, Slurm (Cluster Director), and Compute Engine VMs, covering Cluster Director APIs, least-privilege IAM, Cloud Logging Log Analytics, managed add-o…",
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md": {
-          "sha": "f3915d990dcb4ff94f88d5ac5627483d4ab2e081",
+          "sha": "1c4b157096b75d6b479e6b09f53f1f5fc145221e",
           "name": "mldiagnostics-mlrun-discovery",
-          "description": "Discovers, lists, filters, and inspects Google Cloud ML Diagnostics MachineLearningRuns, workload mappings, profiler targets, and XProf profiler sessions across GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads using gcloud alpha mldiagnost…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "description": "Finds, lists, filters, and inspects TPU and GPU training runs, workload mappings, profiler targets, and XProf sessions in Google Cloud ML Diagnostics across GKE, Slurm (Cluster Director), and Compute Engine VMs using gcloud alpha mldiagnostics. Use when locat…",
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/cloud/mldiagnostics-profile-capture/SKILL.md": {
-          "sha": "444d29c05ebef216c033dbc020f8edc760517168",
+          "sha": "921265fec38251f5dd761acea01b7d77039a02bd",
           "name": "mldiagnostics-profile-capture",
-          "description": "Captures live on-demand XProf profiles, starts or stops Preview continuous profiling sweeps, takes continuous profiling snapshots, and troubleshoots live capture or target failures for active Google Cloud ML Diagnostics runs across GKE, Slurm (Cluster Directo…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "description": "Profiles active TPU and GPU training workloads on GKE, Slurm (Cluster Director), and Compute Engine VMs using managed Cloud XProf and gcloud alpha mldiagnostics: triggers live on-demand XProf captures, manages Preview continuous profiling sweeps and snapshots…",
+          "last_updated": "2026-12-23T02:02:41Z"
+        },
+        "skills/cloud/mldiagnostics-run-analysis/SKILL.md": {
+          "sha": "b20d32db28af7abfcc4b8ee72efc2b1473ae9ec8",
+          "name": "mldiagnostics-run-analysis",
+          "description": "Summarizes failures, hangs, performance regressions, and automated XProf analysis reports for Google Cloud ML Diagnostics MachineLearningRuns across GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads. Inspects monitored events and analyzerRe…",
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/cloud/pathways-workload/SKILL.md": {
           "sha": "4e4ea6541fd5a692a4855f3bbd5623d09dcc6b8f",
@@ -1910,10 +1916,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/developers/finding-google-skills/SKILL.md": {
-          "sha": "53b7194400aafcd9ee15fc99ca029ffa85204417",
+          "sha": "7dc7d1d3d57ae0cd278e33b05a8a033289f5bbd2",
           "name": "finding-google-skills",
           "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/developers/gerrit-code-review/SKILL.md": {
           "sha": "b818bd890906370c5e21b7057ae0df3ac15dc22f",

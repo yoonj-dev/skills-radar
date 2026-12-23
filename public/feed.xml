@@ -6,7 +6,119 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 10:15:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:03:36 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · finding-google-skills</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:3abd73722230</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>skills/developers/finding-google-skills/SKILL.md — Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…</description>
+    </item>
+    <item>
+      <title>[ADDED] google/skills · mldiagnostics-run-analysis</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:bfedc54d1aed</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-run-analysis/SKILL.md — Summarizes failures, hangs, performance regressions, and automated XProf analysis reports for Google Cloud ML Diagnostics MachineLearningRuns across GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads. Inspects monitored events and analyzerRe…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-profile-capture</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:db50287c011b</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-profile-capture/SKILL.md — Profiles active TPU and GPU training workloads on GKE, Slurm (Cluster Director), and Compute Engine VMs using managed Cloud XProf and gcloud alpha mldiagnostics: triggers live on-demand XProf captures, manages Preview continuous profiling sweeps and snapshots…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-mlrun-discovery</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:e703ab910216</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md — Finds, lists, filters, and inspects TPU and GPU training runs, workload mappings, profiler targets, and XProf sessions in Google Cloud ML Diagnostics across GKE, Slurm (Cluster Director), and Compute Engine VMs using gcloud alpha mldiagnostics. Use when locat…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-infra-setup</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:b31dc940d044</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-infra-setup/SKILL.md — Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU training workloads on GKE Standard, Slurm (Cluster Director), and Compute Engine VMs, covering Cluster Director APIs, least-privilege IAM, Cloud Logging Log Analytics, managed add-o…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-byo-profile</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:832fe5592ed5</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-byo-profile/SKILL.md — Opens and imports existing standalone XProf .xplane.pb trace files from Cloud Storage (GCS) or local disk into managed Cloud XProf as Bring-Your-Own-Profile (BYO) runs using gcloud alpha mldiagnostics. Use when viewing offline TPU or GPU .xplane.pb traces in…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · finding-google-skills</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:885f9e9050d9</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>plugins/home/google-home-developer/skills/finding-google-skills/SKILL.md — Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · finding-google-skills</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:28dfbad85813</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>plugins/health/google-health-developer/skills/finding-google-skills/SKILL.md — Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · finding-google-skills</title>
+      <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
+      <guid isPermaLink="false">skills-radar:0f03b48bed42</guid>
+      <pubDate>Wed, 23 Dec 2026 02:02:41 +0000</pubDate>
+      <category>official</category>
+      <description>plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md — Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or A…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · test-driven-development</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/6d9652ef3c1d...702dac3bb228</link>
+      <guid isPermaLink="false">skills-radar:583eb05a3f06</guid>
+      <pubDate>Tue, 22 Dec 2026 22:03:08 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/test-driven-development/SKILL.md — Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing function…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · spec-driven-development</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/6d9652ef3c1d...702dac3bb228</link>
+      <guid isPermaLink="false">skills-radar:3a63b7f8e696</guid>
+      <pubDate>Tue, 22 Dec 2026 22:03:08 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/spec-driven-development/SKILL.md — Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exis…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · deprecation-and-migration</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/6d9652ef3c1d...702dac3bb228</link>
+      <guid isPermaLink="false">skills-radar:51c6c22e5a1f</guid>
+      <pubDate>Tue, 22 Dec 2026 22:03:08 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/deprecation-and-migration/SKILL.md — Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expan…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · api-and-interface-design</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/6d9652ef3c1d...702dac3bb228</link>
+      <guid isPermaLink="false">skills-radar:8957b974c156</guid>
+      <pubDate>Tue, 22 Dec 2026 22:03:08 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/api-and-interface-design/SKILL.md — Guides stable API and interface design. Use when designing APIs, module boundaries, or any public interface. Use when creating REST or GraphQL endpoints, defining type contracts between modules, or establishing boundaries between frontend and backend.</description>
+    </item>
+    <item>
+      <title>[UPDATED] anthropics/skills · claude-api</title>
+      <link>https://github.com/anthropics/skills/compare/c82f95bc9d46...719bc4d77075</link>
+      <guid isPermaLink="false">skills-radar:544b7ec7082d</guid>
+      <pubDate>Tue, 22 Dec 2026 19:49:57 +0000</pubDate>
+      <category>official</category>
+      <description>skills/claude-api/SKILL.md — Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it "looks like a one-liner" — whenever: th…</description>
+    </item>
     <item>
       <title>[UPDATED] google/skills · gemini-api</title>
       <link>https://github.com/google/skills/commit/50f46fa074ee77168d1d3ea8b01bc859b33a95be</link>
@@ -294,118 +406,6 @@
       <pubDate>Tue, 08 Dec 2026 16:39:55 +0000</pubDate>
       <category>official</category>
       <description>skills/nano-banana-parallax/SKILL.md — feat: add nano-banana-parallax skill</description>
-    </item>
-    <item>
-      <title>[UPDATED] anthropics/skills · claude-api</title>
-      <link>https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0</link>
-      <guid isPermaLink="false">skills-radar:f7eaeaa5c8fd</guid>
-      <pubDate>Fri, 04 Dec 2026 17:28:56 +0000</pubDate>
-      <category>official</category>
-      <description>skills/claude-api/SKILL.md — Update claude-api skill: harness audit, vision, and SDK examples (#2335)</description>
-    </item>
-    <item>
-      <title>[UPDATED] anthropics/skills · claude-api</title>
-      <link>https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6</link>
-      <guid isPermaLink="false">skills-radar:f8579c760a68</guid>
-      <pubDate>Tue, 01 Dec 2026 23:11:23 +0000</pubDate>
-      <category>official</category>
-      <description>skills/claude-api/SKILL.md — Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides (#2327)</description>
-    </item>
-    <item>
-      <title>[ADDED] google-gemini/demolab · deep-research</title>
-      <link>https://github.com/google-gemini/demolab/commit/6a5e364114af46a31afd64f833a41e3d83271da6</link>
-      <guid isPermaLink="false">skills-radar:9f92f576be20</guid>
-      <pubDate>Fri, 27 Nov 2026 13:47:30 +0000</pubDate>
-      <category>official</category>
-      <description>skills/deep-research/SKILL.md — Merge pull request #2 from google-gemini/add-deep-research</description>
-    </item>
-    <item>
-      <title>[ADDED] google-gemini/demolab · deep-research</title>
-      <link>https://github.com/google-gemini/demolab/commit/199811528de7dab339492ea05036cccbd73e27de</link>
-      <guid isPermaLink="false">skills-radar:755d86c660fa</guid>
-      <pubDate>Fri, 27 Nov 2026 13:33:34 +0000</pubDate>
-      <category>official</category>
-      <description>skills/deep-research/SKILL.md — feat: add deep-research skill</description>
-    </item>
-    <item>
-      <title>[UPDATED] anthropics/skills · pptx</title>
-      <link>https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba</link>
-      <guid isPermaLink="false">skills-radar:f8e5f5e8bfd7</guid>
-      <pubDate>Mon, 16 Nov 2026 14:22:47 +0000</pubDate>
-      <category>official</category>
-      <description>skills/pptx/SKILL.md — Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.py and soffice.py fixes (#2221)</description>
-    </item>
-    <item>
-      <title>[UPDATED] anthropics/skills · docx</title>
-      <link>https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba</link>
-      <guid isPermaLink="false">skills-radar:1f4c81c52df3</guid>
-      <pubDate>Mon, 16 Nov 2026 14:22:47 +0000</pubDate>
-      <category>official</category>
-      <description>skills/docx/SKILL.md — Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.py and soffice.py fixes (#2221)</description>
-    </item>
-    <item>
-      <title>[UPDATED] anthropics/skills · pptx</title>
-      <link>https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064</link>
-      <guid isPermaLink="false">skills-radar:f8eba41b548e</guid>
-      <pubDate>Sat, 14 Nov 2026 15:16:42 +0000</pubDate>
-      <category>official</category>
-      <description>skills/pptx/SKILL.md — Update docx, pptx, xlsx, and pdf skills (#2217)</description>
-    </item>
-    <item>
-      <title>[UPDATED] anthropics/skills · docx</title>
-      <link>https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064</link>
-      <guid isPermaLink="false">skills-radar:19132ffaf3e5</guid>
-      <pubDate>Sat, 14 Nov 2026 15:16:42 +0000</pubDate>
-      <category>official</category>
-      <description>skills/docx/SKILL.md — Update docx, pptx, xlsx, and pdf skills (#2217)</description>
-    </item>
-    <item>
-      <title>[ADDED] JetBrains/skills · dataverse</title>
-      <link>https://github.com/JetBrains/skills/commit/3f53782dec7b5424bf6e8efbb90a46ee26f31798</link>
-      <guid isPermaLink="false">skills-radar:be9c6a99a040</guid>
-      <pubDate>Wed, 21 Oct 2026 19:05:25 +0000</pubDate>
-      <category>official</category>
-      <description>dataverse/SKILL.md — Merge pull request #25 from arorashivam96/add-microsoft-dataverse-skills</description>
-    </item>
-    <item>
-      <title>[UPDATED] JetBrains/skills · dataverse</title>
-      <link>https://github.com/JetBrains/skills/commit/235c976c0688dee7e0d1e6ab58c4d3d71bfe789d</link>
-      <guid isPermaLink="false">skills-radar:09f8f4593456</guid>
-      <pubDate>Fri, 09 Oct 2026 23:03:25 +0000</pubDate>
-      <category>official</category>
-      <description>dataverse/SKILL.md — docs: update JetBrains tile telemetry to agent/&lt;host&gt; suffix</description>
-    </item>
-    <item>
-      <title>[UPDATED] JetBrains/skills · dataverse</title>
-      <link>https://github.com/JetBrains/skills/commit/57b65f7a1f5760dc320c47eeb2f4304ddc389daa</link>
-      <guid isPermaLink="false">skills-radar:c072c8d15cd5</guid>
-      <pubDate>Fri, 09 Oct 2026 19:42:40 +0000</pubDate>
-      <category>official</category>
-      <description>dataverse/SKILL.md — Drop bundled auth.py + enable-mcp-client.py from tile (dv-connect fetches them from canonical at connect-time)</description>
-    </item>
-    <item>
-      <title>[UPDATED] JetBrains/skills · dataverse</title>
-      <link>https://github.com/JetBrains/skills/commit/85940b12532f7f3d2ca8aed9d01c4d1a4aa9ebe7</link>
-      <guid isPermaLink="false">skills-radar:72283a97d9fc</guid>
-      <pubDate>Fri, 09 Oct 2026 19:19:33 +0000</pubDate>
-      <category>official</category>
-      <description>dataverse/SKILL.md — Add Raj's domain to trigger (plugins/custom-API/.NET/IOrganizationService) so Dataverse .NET prompts unpack too</description>
-    </item>
-    <item>
-      <title>[UPDATED] JetBrains/skills · dataverse</title>
-      <link>https://github.com/JetBrains/skills/commit/bb0ede58dd4fd6af9fe140068b853ef906d2cab4</link>
-      <guid isPermaLink="false">skills-radar:02f9e2ad29b1</guid>
-      <pubDate>Fri, 09 Oct 2026 19:15:44 +0000</pubDate>
-      <category>official</category>
-      <description>dataverse/SKILL.md — Surface analytics/notebook/Python-SDK in trigger (persona coverage: Priya Jupyter use case)</description>
-    </item>
-    <item>
-      <title>[UPDATED] JetBrains/skills · dataverse</title>
-      <link>https://github.com/JetBrains/skills/commit/49aed7d78756e5ecf63d72d927733093ad15bd5e</link>
-      <guid isPermaLink="false">skills-radar:83219fa2087d</guid>
-      <pubDate>Fri, 09 Oct 2026 18:01:41 +0000</pubDate>
-      <category>official</category>
-      <description>dataverse/SKILL.md — Broaden activation trigger (data/env requests, not just 'connect') + global -g install</description>
     </item>
   </channel>
 </rss>
