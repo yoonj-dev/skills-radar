@@ -6,7 +6,47 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 05:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:11:11 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · google-cloud-slo-alert-configuration</title>
+      <link>https://github.com/google/skills/compare/1e081a7ac3b3...1b23be6297ec</link>
+      <guid isPermaLink="false">skills-radar:e5e1eb177dc7</guid>
+      <pubDate>Wed, 23 Dec 2026 16:03:30 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/google-cloud-slo-alert-configuration/SKILL.md — Configures Cloud Monitoring PromQL-based Service Level Objective (SLO) alerting policies on Google Cloud for resources registered in App Hub or individually specified. Generates Terraform output. Use when the user asks to configure an SLO or Service Level Obj…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · cloud-monitoring-promql-query</title>
+      <link>https://github.com/google/skills/compare/1e081a7ac3b3...1b23be6297ec</link>
+      <guid isPermaLink="false">skills-radar:bc137814fdf5</guid>
+      <pubDate>Wed, 23 Dec 2026 16:03:30 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-monitoring-promql-query/SKILL.md — Generates valid PromQL queries from Cloud Monitoring metric descriptors and resource parameters. Use when asked to create, generate, write, or format PromQL queries, PromQL strings, or PromQL aggregations for Cloud Monitoring metrics and resources. Don't use…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · cloud-monitoring-list-time-series-request</title>
+      <link>https://github.com/google/skills/compare/1e081a7ac3b3...1b23be6297ec</link>
+      <guid isPermaLink="false">skills-radar:7244d0888f06</guid>
+      <pubDate>Wed, 23 Dec 2026 16:03:30 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-monitoring-list-time-series-request/SKILL.md — Generates valid Cloud Monitoring ListTimeSeries requests and aggregation specifications from metric descriptors and resource parameters. Use when asked to create, generate, format, or build ListTimeSeries requests, JSON payloads, filter expressions, or aligne…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · cloud-monitoring-alert-configuration</title>
+      <link>https://github.com/google/skills/compare/1e081a7ac3b3...1b23be6297ec</link>
+      <guid isPermaLink="false">skills-radar:2815539b2e42</guid>
+      <pubDate>Wed, 23 Dec 2026 16:03:30 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-monitoring-alert-configuration/SKILL.md — Configures Cloud Monitoring alerting policies using Terraform and PromQL across Cloud Run, Google Kubernetes Engine (GKE), Compute Engine, AI Hypercomputer reservations, Vertex AI Agent Engine, and generic Google Cloud resources. Use when creating, reviewing,…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · agent-platform-alert-configuration</title>
+      <link>https://github.com/google/skills/compare/1e081a7ac3b3...1b23be6297ec</link>
+      <guid isPermaLink="false">skills-radar:270d1cdde54b</guid>
+      <pubDate>Wed, 23 Dec 2026 16:03:30 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/agent-platform-alert-configuration/SKILL.md — Configures best-practice alerting policies for AI agents using OpenTelemetry (OTel) metrics, generating output as Terraform (.tf) configuration files. Use when analyzing, writing, or deploying alerting policies to monitor agent latency, error rates, token usa…</description>
+    </item>
     <item>
       <title>[UPDATED] google/skills · finding-google-skills</title>
       <link>https://github.com/google/skills/compare/50f46fa074ee...1e081a7ac3b3</link>
@@ -366,46 +406,6 @@
       <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
       <category>official</category>
       <description>.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
-    </item>
-    <item>
-      <title>[UPDATED] microsoft/skills · azure-app-onboard</title>
-      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
-      <guid isPermaLink="false">skills-radar:577b05b34e8d</guid>
-      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
-      <category>official</category>
-      <description>.github/plugins/azure-skills/skills/azure-app-onboard/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
-    </item>
-    <item>
-      <title>[UPDATED] microsoft/skills · azure-app-onboard-prereq</title>
-      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
-      <guid isPermaLink="false">skills-radar:53ce2cd03264</guid>
-      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
-      <category>official</category>
-      <description>.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
-    </item>
-    <item>
-      <title>[UPDATED] microsoft/skills · azure-ai</title>
-      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
-      <guid isPermaLink="false">skills-radar:4fed29492999</guid>
-      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
-      <category>official</category>
-      <description>.github/plugins/azure-skills/skills/azure-ai/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
-    </item>
-    <item>
-      <title>[ADDED] google-gemini/demolab · nano-banana-parallax</title>
-      <link>https://github.com/google-gemini/demolab/commit/482f4ef68d6faf4daca4443aca7a63d073f8f21d</link>
-      <guid isPermaLink="false">skills-radar:f4e228cb838c</guid>
-      <pubDate>Tue, 08 Dec 2026 16:46:51 +0000</pubDate>
-      <category>official</category>
-      <description>skills/nano-banana-parallax/SKILL.md — Merge pull request #5 from google-gemini/add-nano-banana-parallax</description>
-    </item>
-    <item>
-      <title>[ADDED] google-gemini/demolab · nano-banana-parallax</title>
-      <link>https://github.com/google-gemini/demolab/commit/27dc19876c1fef740fbb01ca9b58ac01a5c2c75f</link>
-      <guid isPermaLink="false">skills-radar:fcb403362ef3</guid>
-      <pubDate>Tue, 08 Dec 2026 16:39:55 +0000</pubDate>
-      <category>official</category>
-      <description>skills/nano-banana-parallax/SKILL.md — feat: add nano-banana-parallax skill</description>
     </item>
   </channel>
 </rss>
