@@ -1,5 +1,35 @@
 [
   {
+    "id": "b6189de439b2",
+    "date": "2026-12-24T15:00:20Z",
+    "repo": "google-gemini/demolab",
+    "repo_id": "google-gemini-demolab",
+    "category": "official",
+    "skill_path": "skills/deep-research/SKILL.md",
+    "skill_name": "deep-research",
+    "change_type": "updated",
+    "old_sha": "840a26b78cb9c270529560fe009b686b91e48b4c",
+    "new_sha": "12ceac692576880a05c5aa8204582cc05139ea2b",
+    "diff_url": "https://github.com/google-gemini/demolab/compare/5fea8df7114d...19edd061dae1",
+    "source_url": "https://github.com/google-gemini/demolab/blob/main/skills/deep-research/SKILL.md",
+    "summary": "Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, analyze, and synthesize information. Use for broad surveys, multi-angle investigations, or exhaustive comparisons. Do not use for simple factual loo…"
+  },
+  {
+    "id": "60f3e7beb0c2",
+    "date": "2026-12-24T13:30:02Z",
+    "repo": "google/skills",
+    "repo_id": "google-skills",
+    "category": "official",
+    "skill_path": "skills/platform-devices/litert-google-tensor/SKILL.md",
+    "skill_name": "litert-google-tensor",
+    "change_type": "updated",
+    "old_sha": "8988ec59f3d494aee88457b5d397650ccc40dd79",
+    "new_sha": "0d51bd9445b5533db51042c5803198b43cff24a1",
+    "diff_url": "https://github.com/google/skills/compare/1b23be6297ec...89b3b354b947",
+    "source_url": "https://github.com/google/skills/blob/main/skills/platform-devices/litert-google-tensor/SKILL.md",
+    "summary": "Compiles LiteRT (.tflite) models ahead-of-time for Google Tensor TPUs (Tensor G5 on Pixel 10, Tensor G6 on Pixel 11) on Linux x86_64 or Google Colab (--colab on macOS, Windows, ARM), benchmarks them with benchmark_model on a USB Pixel or a remote Pixel in Dev…"
+  },
+  {
     "id": "e5e1eb177dc7",
     "date": "2026-12-23T16:03:30Z",
     "repo": "google/skills",
