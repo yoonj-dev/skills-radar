@@ -1,5 +1,20 @@
 [
   {
+    "id": "b2681e5ce054",
+    "date": "2026-12-26T20:06:27Z",
+    "repo": "google/skills",
+    "repo_id": "google-skills",
+    "category": "official",
+    "skill_path": "skills/cloud/cloud-network-insights/SKILL.md",
+    "skill_name": "cloud-network-insights",
+    "change_type": "updated",
+    "old_sha": "b8a1f5e132260b075aa38815ecc552f56ade1305",
+    "new_sha": "c885d6a211349523c8282811c42b1a0620490d4d",
+    "diff_url": "https://github.com/google/skills/compare/89b3b354b947...5e1c6af1a26e",
+    "source_url": "https://github.com/google/skills/blob/main/skills/cloud/cloud-network-insights/SKILL.md",
+    "summary": "Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…"
+  },
+  {
     "id": "b6189de439b2",
     "date": "2026-12-24T15:00:20Z",
     "repo": "google-gemini/demolab",

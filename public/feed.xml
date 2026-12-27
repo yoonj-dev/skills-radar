@@ -6,7 +6,15 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 04:56:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:42:42 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · cloud-network-insights</title>
+      <link>https://github.com/google/skills/compare/89b3b354b947...5e1c6af1a26e</link>
+      <guid isPermaLink="false">skills-radar:b2681e5ce054</guid>
+      <pubDate>Sat, 26 Dec 2026 20:06:27 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-network-insights/SKILL.md — Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…</description>
+    </item>
     <item>
       <title>[UPDATED] google-gemini/demolab · deep-research</title>
       <link>https://github.com/google-gemini/demolab/compare/5fea8df7114d...19edd061dae1</link>
@@ -398,14 +406,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
       <category>engineering</category>
       <description>skills/brainstorming/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
-    </item>
-    <item>
-      <title>[UPDATED] microsoft/skills · microsoft-foundry</title>
-      <link>https://github.com/microsoft/skills/commit/97ff865966d669c47be27703977f30df64d3533b</link>
-      <guid isPermaLink="false">skills-radar:71e1edd38489</guid>
-      <pubDate>Tue, 08 Dec 2026 18:01:05 +0000</pubDate>
-      <category>official</category>
-      <description>.github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md — Merge pull request #536 from microsoft/sync/copilot-for-azure-48045816311</description>
     </item>
   </channel>
 </rss>

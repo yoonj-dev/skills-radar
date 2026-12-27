@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-25T04:56:51Z",
+  "last_checked": "2026-12-27T04:42:42Z",
   "repos": {
     "addyosmani-agent-skills": {
       "repo": "addyosmani/agent-skills",
@@ -445,9 +445,9 @@
       "branch": "main",
       "category": "official",
       "license_note": "Apache-2.0",
-      "last_checked": "2026-12-25T04:56:51Z",
-      "last_updated": "2026-12-24T13:30:02Z",
-      "head_sha": "89b3b354b947a4a19d5f729591f52c4542526eb4",
+      "last_checked": "2026-12-27T04:42:42Z",
+      "last_updated": "2026-12-26T20:06:27Z",
+      "head_sha": "5e1c6af1a26e6cf78280afe617a438f53a467eca",
       "status": "ok",
       "error": null,
       "skills": {
@@ -980,10 +980,10 @@
           "last_updated": "2026-12-23T16:03:30Z"
         },
         "skills/cloud/cloud-network-insights/SKILL.md": {
-          "sha": "b8a1f5e132260b075aa38815ecc552f56ade1305",
+          "sha": "c885d6a211349523c8282811c42b1a0620490d4d",
           "name": "cloud-network-insights",
           "description": "Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-26T20:06:27Z"
         },
         "skills/cloud/cloud-operator-admin-setup/SKILL.md": {
           "sha": "591cb388e7b24827ea380e4184f33b038d9bde66",
