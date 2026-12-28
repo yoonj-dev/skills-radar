@@ -1,5 +1,20 @@
 [
   {
+    "id": "2be1cbc3f7fe",
+    "date": "2026-12-27T06:04:20Z",
+    "repo": "google/skills",
+    "repo_id": "google-skills",
+    "category": "official",
+    "skill_path": "skills/cloud/google-cloud-networking-observability/SKILL.md",
+    "skill_name": "google-cloud-networking-observability",
+    "change_type": "updated",
+    "old_sha": "bcebe39dcd2105d95e5bf615ee60b6de32f57516",
+    "new_sha": "fda31fc59b4bbd9e138845b979c0cc07bed74eaf",
+    "diff_url": "https://github.com/google/skills/compare/5e1c6af1a26e...d2539b36e10e",
+    "source_url": "https://github.com/google/skills/blob/main/skills/cloud/google-cloud-networking-observability/SKILL.md",
+    "summary": "Investigates Google Cloud networking issues using Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL certificates, Cloud DNS…"
+  },
+  {
     "id": "b2681e5ce054",
     "date": "2026-12-26T20:06:27Z",
     "repo": "google/skills",

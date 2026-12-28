@@ -6,7 +6,15 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 04:42:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:06:32 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · google-cloud-networking-observability</title>
+      <link>https://github.com/google/skills/compare/5e1c6af1a26e...d2539b36e10e</link>
+      <guid isPermaLink="false">skills-radar:2be1cbc3f7fe</guid>
+      <pubDate>Sun, 27 Dec 2026 06:04:20 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/google-cloud-networking-observability/SKILL.md — Investigates Google Cloud networking issues using Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL certificates, Cloud DNS…</description>
+    </item>
     <item>
       <title>[UPDATED] google/skills · cloud-network-insights</title>
       <link>https://github.com/google/skills/compare/89b3b354b947...5e1c6af1a26e</link>
@@ -398,14 +406,6 @@
       <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
       <category>engineering</category>
       <description>skills/diagnosing-superpowers/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
-    </item>
-    <item>
-      <title>[UPDATED] obra/superpowers · brainstorming</title>
-      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
-      <guid isPermaLink="false">skills-radar:e5493c7aff02</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/brainstorming/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
     </item>
   </channel>
 </rss>

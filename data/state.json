@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-27T04:42:42Z",
+  "last_checked": "2026-12-28T05:06:32Z",
   "repos": {
     "addyosmani-agent-skills": {
       "repo": "addyosmani/agent-skills",
@@ -445,9 +445,9 @@
       "branch": "main",
       "category": "official",
       "license_note": "Apache-2.0",
-      "last_checked": "2026-12-27T04:42:42Z",
-      "last_updated": "2026-12-26T20:06:27Z",
-      "head_sha": "5e1c6af1a26e6cf78280afe617a438f53a467eca",
+      "last_checked": "2026-12-28T05:06:32Z",
+      "last_updated": "2026-12-27T06:04:20Z",
+      "head_sha": "d2539b36e10eaa0bdf82cd317e7c2474e36b86a1",
       "status": "ok",
       "error": null,
       "skills": {
@@ -1532,10 +1532,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/google-cloud-networking-observability/SKILL.md": {
-          "sha": "bcebe39dcd2105d95e5bf615ee60b6de32f57516",
+          "sha": "fda31fc59b4bbd9e138845b979c0cc07bed74eaf",
           "name": "google-cloud-networking-observability",
           "description": "Investigates Google Cloud networking issues using Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL certificates, Cloud DNS…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-27T06:04:20Z"
         },
         "skills/cloud/google-cloud-recipe-auth/SKILL.md": {
           "sha": "ccab69240732e08494c6db8f377f1377810df8cd",
