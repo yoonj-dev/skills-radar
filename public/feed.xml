@@ -6,7 +6,79 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 05:06:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:13:29 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-run-analysis</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:5abf53bd05f9</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-run-analysis/SKILL.md — Summarizes failures, hangs, performance regressions, and automated XProf analysis reports for Google Cloud ML Diagnostics MachineLearningRuns across GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads. Inspects monitored events and analyzerRe…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-profile-capture</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:fbbe29ed7f13</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-profile-capture/SKILL.md — Profiles active TPU and GPU training workloads on GKE, Slurm (Cluster Director), and Compute Engine VMs using managed Cloud XProf and gcloud alpha mldiagnostics: triggers live on-demand XProf captures, manages Preview continuous profiling sweeps and snapshots…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-mlrun-discovery</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:d1f2456098e4</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md — Finds, lists, filters, and inspects TPU and GPU training runs, workload mappings, profiler targets, and XProf sessions in Google Cloud ML Diagnostics across GKE, Slurm (Cluster Director), and Compute Engine VMs using gcloud alpha mldiagnostics. Use when locat…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · mldiagnostics-infra-setup</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:05a5d933672d</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/mldiagnostics-infra-setup/SKILL.md — Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU training workloads on GKE Standard, Slurm (Cluster Director), and Compute Engine VMs, covering Cluster Director APIs, least-privilege IAM, Cloud Logging Log Analytics, managed add-o…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · google-cloud-solution-n-tier-serverless-web-app</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:157a31942aa6</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/google-cloud-solution-n-tier-serverless-web-app/SKILL.md — Assists in designing and implementing secure n-tier serverless web applications and microservices on Google Cloud. Use when users need architecture designs, security checklists, Terraform code, or deployment guidance for multi-tier serverless apps, regional d…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · google-cloud-solution-agentic-ai-data-science-workflow</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:2799d02688e4</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow/SKILL.md — DEPRECATED. Use the google-cloud-solution-agentic-analytics-spark-knowledge-catalog skill instead.</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · google-cloud-filestore-autoscale</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:03a1a30f14cb</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/google-cloud-filestore-autoscale/SKILL.md — Inspects Filestore capacity and utilization on Google Cloud, evaluates storage scaling rules, and performs capacity autoscaling (scale UP for low free space or scale DOWN for cost optimization). Use when monitoring Filestore instance headroom, resizing instan…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · cloud-run-alert-configuration</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:0d5a79894116</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-run-alert-configuration/SKILL.md — Configures best-practice, high-signal alerting policies for Cloud Run resources on Google Cloud (services, jobs, and worker pools) based on seasoned SRE practices. Use when analyzing, recommending, writing, or deploying Terraform PromQL alerting policies to m…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · bigquery-migration-validator</title>
+      <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
+      <guid isPermaLink="false">skills-radar:64a42bbd6dcf</guid>
+      <pubDate>Mon, 28 Dec 2026 21:48:47 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/bigquery-migration-validator/SKILL.md — Validates that tables migrated to BigQuery match their source (Teradata, Snowflake, Oracle, Redshift, Databricks, PostgreSQL, SQL Server, MySQL, MariaDB, Hive, Impala, Vertica) with the BigQuery Migration Service validation tool: schema and data type comparis…</description>
+    </item>
     <item>
       <title>[UPDATED] google/skills · google-cloud-networking-observability</title>
       <link>https://github.com/google/skills/compare/5e1c6af1a26e...d2539b36e10e</link>
@@ -334,78 +406,6 @@
       <pubDate>Fri, 18 Dec 2026 08:43:58 +0000</pubDate>
       <category>official</category>
       <description>skills/gemini-api-cli/SKILL.md — Merge pull request #123 from google-gemini/fix/gemini-api-cli-v0.8.0</description>
-    </item>
-    <item>
-      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-cli</title>
-      <link>https://github.com/google-gemini/gemini-skills/commit/2717ae15dac91754e2a08c97ea09382f27db3821</link>
-      <guid isPermaLink="false">skills-radar:2fc80441be98</guid>
-      <pubDate>Fri, 18 Dec 2026 04:37:12 +0000</pubDate>
-      <category>official</category>
-      <description>skills/gemini-api-cli/SKILL.md — fix(gemini-api-cli): align SKILL.md with gemini-api v0.8.0</description>
-    </item>
-    <item>
-      <title>[ADDED] google-gemini/demolab · research-visuals</title>
-      <link>https://github.com/google-gemini/demolab/commit/01886bff281fadf0a36313f3143607b8ac2ae78c</link>
-      <guid isPermaLink="false">skills-radar:afce5d77fe9f</guid>
-      <pubDate>Fri, 18 Dec 2026 03:54:43 +0000</pubDate>
-      <category>official</category>
-      <description>skills/research-visuals/SKILL.md — feat: add research-visuals skill</description>
-    </item>
-    <item>
-      <title>[UPDATED] google-gemini/gemini-skills · gemini-embeddings-rag</title>
-      <link>https://github.com/google-gemini/gemini-skills/commit/32f0a3c7d56e1fe5f72e6b8205d6f00ec5c34212</link>
-      <guid isPermaLink="false">skills-radar:a099d428218d</guid>
-      <pubDate>Thu, 17 Dec 2026 10:10:23 +0000</pubDate>
-      <category>official</category>
-      <description>skills/gemini-embeddings-rag/SKILL.md — Merge pull request #119 from google-gemini/fix/embeddings-rag-yaml</description>
-    </item>
-    <item>
-      <title>[UPDATED] google-gemini/gemini-skills · gemini-embeddings-rag</title>
-      <link>https://github.com/google-gemini/gemini-skills/commit/e1075315eac358c3184206e02571cb99fc4d3c95</link>
-      <guid isPermaLink="false">skills-radar:9ca15a2a0810</guid>
-      <pubDate>Thu, 17 Dec 2026 10:01:44 +0000</pubDate>
-      <category>official</category>
-      <description>skills/gemini-embeddings-rag/SKILL.md — fix(gemini-embeddings-rag): quote YAML frontmatter description</description>
-    </item>
-    <item>
-      <title>[UPDATED] obra/superpowers · subagent-driven-development</title>
-      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
-      <guid isPermaLink="false">skills-radar:f5e90b7ef983</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/subagent-driven-development/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
-    </item>
-    <item>
-      <title>[UPDATED] obra/superpowers · requesting-code-review</title>
-      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
-      <guid isPermaLink="false">skills-radar:dffd37538c71</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/requesting-code-review/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
-    </item>
-    <item>
-      <title>[UPDATED] obra/superpowers · finishing-a-development-branch</title>
-      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
-      <guid isPermaLink="false">skills-radar:15a445ce951a</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/finishing-a-development-branch/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
-    </item>
-    <item>
-      <title>[UPDATED] obra/superpowers · executing-plans</title>
-      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
-      <guid isPermaLink="false">skills-radar:d391b611bc19</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/executing-plans/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
-    </item>
-    <item>
-      <title>[UPDATED] obra/superpowers · diagnosing-superpowers</title>
-      <link>https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195</link>
-      <guid isPermaLink="false">skills-radar:0dcfef532b28</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:15 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/diagnosing-superpowers/SKILL.md — Release v7.1.0: fewer brainstorming questions, quicker small fixes, safer worktree cleanup (#2792)</description>
     </item>
   </channel>
 </rss>

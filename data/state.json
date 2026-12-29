@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-28T05:06:32Z",
+  "last_checked": "2026-12-29T06:13:29Z",
   "repos": {
     "addyosmani-agent-skills": {
       "repo": "addyosmani/agent-skills",
@@ -445,9 +445,9 @@
       "branch": "main",
       "category": "official",
       "license_note": "Apache-2.0",
-      "last_checked": "2026-12-28T05:06:32Z",
-      "last_updated": "2026-12-27T06:04:20Z",
-      "head_sha": "d2539b36e10eaa0bdf82cd317e7c2474e36b86a1",
+      "last_checked": "2026-12-29T06:13:29Z",
+      "last_updated": "2026-12-28T21:48:47Z",
+      "head_sha": "ecdd166e795623cab30a97e4dcda8ea1bdf9c812",
       "status": "ok",
       "error": null,
       "skills": {
@@ -854,10 +854,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/bigquery-migration-validator/SKILL.md": {
-          "sha": "3b4aeaa7bd2a335f60d06b62319ef4fe17b4e2ae",
+          "sha": "ffa1187c657ff72c3daecb2083181eca03f72126",
           "name": "bigquery-migration-validator",
           "description": "Validates that tables migrated to BigQuery match their source (Teradata, Snowflake, Oracle, Redshift, Databricks, PostgreSQL, SQL Server, MySQL, MariaDB, Hive, Impala, Vertica) with the BigQuery Migration Service validation tool: schema and data type comparis…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/bigquery-observability/SKILL.md": {
           "sha": "615040aee8a9ea1c7decc8911fb4c8c9016ef339",
@@ -1010,10 +1010,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/cloud-run-alert-configuration/SKILL.md": {
-          "sha": "de1181829a213b5da561eaba9b73045bfe5d7a6e",
+          "sha": "c57492f9045e77eba77bd486a18519272186853a",
           "name": "cloud-run-alert-configuration",
           "description": "Configures best-practice, high-signal alerting policies for Cloud Run resources on Google Cloud (services, jobs, and worker pools) based on seasoned SRE practices. Use when analyzing, recommending, writing, or deploying Terraform PromQL alerting policies to m…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/cloud-run-basics/SKILL.md": {
           "sha": "1b8f4581b638691f4bea492e68e6e088833532bf",
@@ -1508,10 +1508,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/google-cloud-filestore-autoscale/SKILL.md": {
-          "sha": "8f61db79ff1dde17ebbc4a8274d051be0a6db5f4",
+          "sha": "9931e996eabb76454cd417f365701c456a6b40ec",
           "name": "google-cloud-filestore-autoscale",
           "description": "Inspects Filestore capacity and utilization on Google Cloud, evaluates storage scaling rules, and performs capacity autoscaling (scale UP for low free space or scale DOWN for cost optimization). Use when monitoring Filestore instance headroom, resizing instan…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/google-cloud-filestore-log-troubleshooting/SKILL.md": {
           "sha": "08e66971c3dbea62f632415f7b338b1691837d31",
@@ -1592,10 +1592,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow/SKILL.md": {
-          "sha": "ff8be6e029885f6dc3ef1b68c5f1a2f00df47347",
+          "sha": "359961d89c86866ab92ff8253ed6d49305b0ac58",
           "name": "google-cloud-solution-agentic-ai-data-science-workflow",
           "description": "DEPRECATED. Use the google-cloud-solution-agentic-analytics-spark-knowledge-catalog skill instead.",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/google-cloud-solution-agentic-analytics-spark-knowledge-catalog/SKILL.md": {
           "sha": "6ecb7f52b250058e50b322d6e06a758151368fdf",
@@ -1646,10 +1646,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/google-cloud-solution-n-tier-serverless-web-app/SKILL.md": {
-          "sha": "2951c42cdb7f2d301f8e69578d38aedba2d24b92",
+          "sha": "f3c9a836a244cba37c84717fef774d51bb77eba9",
           "name": "google-cloud-solution-n-tier-serverless-web-app",
           "description": "Assists in designing and implementing secure n-tier serverless web applications and microservices on Google Cloud. Use when users need architecture designs, security checklists, Terraform code, or deployment guidance for multi-tier serverless apps, regional d…",
-          "last_updated": "2026-12-21T21:55:24Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/google-cloud-solution-rag-enterprise-search-gke-sqldb/SKILL.md": {
           "sha": "53231c1247c9f83903607e211b880bbad73a8535",
@@ -1808,28 +1808,28 @@
           "last_updated": "2026-12-23T02:02:41Z"
         },
         "skills/cloud/mldiagnostics-infra-setup/SKILL.md": {
-          "sha": "303e38d15897fcb7fd1a34e7fea2a1e622f1272c",
+          "sha": "e49318de55dacb32e23b2822e8adedbab67c7f83",
           "name": "mldiagnostics-infra-setup",
           "description": "Sets up and audits Google Cloud ML Diagnostics infrastructure for TPU and GPU training workloads on GKE Standard, Slurm (Cluster Director), and Compute Engine VMs, covering Cluster Director APIs, least-privilege IAM, Cloud Logging Log Analytics, managed add-o…",
-          "last_updated": "2026-12-23T02:02:41Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md": {
-          "sha": "1c4b157096b75d6b479e6b09f53f1f5fc145221e",
+          "sha": "cce75367d22ff1530180c30970f591fcf37a1dbe",
           "name": "mldiagnostics-mlrun-discovery",
           "description": "Finds, lists, filters, and inspects TPU and GPU training runs, workload mappings, profiler targets, and XProf sessions in Google Cloud ML Diagnostics across GKE, Slurm (Cluster Director), and Compute Engine VMs using gcloud alpha mldiagnostics. Use when locat…",
-          "last_updated": "2026-12-23T02:02:41Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/mldiagnostics-profile-capture/SKILL.md": {
-          "sha": "921265fec38251f5dd761acea01b7d77039a02bd",
+          "sha": "4f630af680d5c4ad906bcf177977e1df5ab2bb75",
           "name": "mldiagnostics-profile-capture",
           "description": "Profiles active TPU and GPU training workloads on GKE, Slurm (Cluster Director), and Compute Engine VMs using managed Cloud XProf and gcloud alpha mldiagnostics: triggers live on-demand XProf captures, manages Preview continuous profiling sweeps and snapshots…",
-          "last_updated": "2026-12-23T02:02:41Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/mldiagnostics-run-analysis/SKILL.md": {
-          "sha": "b20d32db28af7abfcc4b8ee72efc2b1473ae9ec8",
+          "sha": "98f316353fad2bd6e79684944205e9580202ea22",
           "name": "mldiagnostics-run-analysis",
           "description": "Summarizes failures, hangs, performance regressions, and automated XProf analysis reports for Google Cloud ML Diagnostics MachineLearningRuns across GKE, Slurm (Cluster Director), and Compute Engine / Custom workloads. Inspects monitored events and analyzerRe…",
-          "last_updated": "2026-12-23T02:02:41Z"
+          "last_updated": "2026-12-28T21:48:47Z"
         },
         "skills/cloud/pathways-workload/SKILL.md": {
           "sha": "4e4ea6541fd5a692a4855f3bbd5623d09dcc6b8f",
