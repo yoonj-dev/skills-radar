@@ -6,7 +6,71 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 06:13:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:19:36 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · test-driven-development</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:0aa5d8ba5931</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/test-driven-development/SKILL.md — Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing function…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · security-and-hardening</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:fd18198abd69</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/security-and-hardening/SKILL.md — Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · frontend-ui-engineering</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:5709c80e3bf6</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/frontend-ui-engineering/SKILL.md — Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and fe…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · debugging-and-error-recovery</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:538d0c2356ad</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/debugging-and-error-recovery/SKILL.md — Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic app…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · constraint-driven-development</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:bb3b8d0c90f3</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/constraint-driven-development/SKILL.md — Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watche…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · code-simplification</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:d771ca09b5c2</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/code-simplification/SKILL.md — Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Use when asked…</description>
+    </item>
+    <item>
+      <title>[UPDATED] addyosmani/agent-skills · ci-cd-and-automation</title>
+      <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
+      <guid isPermaLink="false">skills-radar:00063119fe87</guid>
+      <pubDate>Wed, 30 Dec 2026 03:28:34 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/ci-cd-and-automation/SKILL.md — Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · cloud-network-insights</title>
+      <link>https://github.com/google/skills/compare/ecdd166e7956...aa26401c87c9</link>
+      <guid isPermaLink="false">skills-radar:6db1ff856e3c</guid>
+      <pubDate>Tue, 29 Dec 2026 20:16:03 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-network-insights/SKILL.md — Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…</description>
+    </item>
     <item>
       <title>[UPDATED] google/skills · mldiagnostics-run-analysis</title>
       <link>https://github.com/google/skills/compare/d2539b36e10e...ecdd166e7956</link>
@@ -342,70 +406,6 @@
       <pubDate>Sat, 19 Dec 2026 22:56:28 +0000</pubDate>
       <category>engineering</category>
       <description>SKILL.md — Merge pull request #392 from blader/release-v5.0.1</description>
-    </item>
-    <item>
-      <title>[UPDATED] google/skills · iam-helper-for-code-aware-access</title>
-      <link>https://github.com/google/skills/commit/4f45609398939b38c39045e4c1d0a184b99838ac</link>
-      <guid isPermaLink="false">skills-radar:50b33634a722</guid>
-      <pubDate>Sat, 19 Dec 2026 00:08:15 +0000</pubDate>
-      <category>official</category>
-      <description>skills/cloud/iam-helper-for-code-aware-access/SKILL.md — No public description</description>
-    </item>
-    <item>
-      <title>[UPDATED] google/skills · google-ads-ios-app-promotion-developer</title>
-      <link>https://github.com/google/skills/commit/b60d7c7355ec16a93766b7f66c6bbc104b62f859</link>
-      <guid isPermaLink="false">skills-radar:60353dfaccb4</guid>
-      <pubDate>Fri, 18 Dec 2026 22:50:07 +0000</pubDate>
-      <category>official</category>
-      <description>skills/ads/google-ads-ios-app-promotion-developer/SKILL.md — Rename ios-app-growth-developer skill to google-ads-ios-app-promotion-developer.</description>
-    </item>
-    <item>
-      <title>[UPDATED] google/skills · api-gateway-troubleshooting</title>
-      <link>https://github.com/google/skills/commit/97e364b0c4c4d8dd6e5e6f22fc6091fc29e21dde</link>
-      <guid isPermaLink="false">skills-radar:8b8f8069b14a</guid>
-      <pubDate>Fri, 18 Dec 2026 18:39:01 +0000</pubDate>
-      <category>official</category>
-      <description>skills/cloud/api-gateway-troubleshooting/SKILL.md — Follow security scheme $ref entries in the API Gateway OpenAPI validator.</description>
-    </item>
-    <item>
-      <title>[UPDATED] google/skills · api-gateway-openapi-spec-authoring</title>
-      <link>https://github.com/google/skills/commit/97e364b0c4c4d8dd6e5e6f22fc6091fc29e21dde</link>
-      <guid isPermaLink="false">skills-radar:419a52b6ef39</guid>
-      <pubDate>Fri, 18 Dec 2026 18:39:01 +0000</pubDate>
-      <category>official</category>
-      <description>skills/cloud/api-gateway-openapi-spec-authoring/SKILL.md — Follow security scheme $ref entries in the API Gateway OpenAPI validator.</description>
-    </item>
-    <item>
-      <title>[UPDATED] google/skills · api-gateway-mcp-server</title>
-      <link>https://github.com/google/skills/commit/97e364b0c4c4d8dd6e5e6f22fc6091fc29e21dde</link>
-      <guid isPermaLink="false">skills-radar:1b5f4d1d4bb6</guid>
-      <pubDate>Fri, 18 Dec 2026 18:39:01 +0000</pubDate>
-      <category>official</category>
-      <description>skills/cloud/api-gateway-mcp-server/SKILL.md — Follow security scheme $ref entries in the API Gateway OpenAPI validator.</description>
-    </item>
-    <item>
-      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-dev</title>
-      <link>https://github.com/google-gemini/gemini-skills/commit/f4f25e3c8b55af599231b0a00f97dfd56d031cb2</link>
-      <guid isPermaLink="false">skills-radar:e50c855e6e32</guid>
-      <pubDate>Fri, 18 Dec 2026 16:38:38 +0000</pubDate>
-      <category>official</category>
-      <description>skills/gemini-api-dev/SKILL.md — feat: add gemini-helium to skills</description>
-    </item>
-    <item>
-      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-cli</title>
-      <link>https://github.com/google-gemini/gemini-skills/commit/f4f25e3c8b55af599231b0a00f97dfd56d031cb2</link>
-      <guid isPermaLink="false">skills-radar:21654c1d3767</guid>
-      <pubDate>Fri, 18 Dec 2026 16:38:38 +0000</pubDate>
-      <category>official</category>
-      <description>skills/gemini-api-cli/SKILL.md — feat: add gemini-helium to skills</description>
-    </item>
-    <item>
-      <title>[UPDATED] google-gemini/gemini-skills · gemini-api-cli</title>
-      <link>https://github.com/google-gemini/gemini-skills/commit/5c22a93505d9e0722aad88fda71401067b39b8e4</link>
-      <guid isPermaLink="false">skills-radar:f334ca832df2</guid>
-      <pubDate>Fri, 18 Dec 2026 08:43:58 +0000</pubDate>
-      <category>official</category>
-      <description>skills/gemini-api-cli/SKILL.md — Merge pull request #123 from google-gemini/fix/gemini-api-cli-v0.8.0</description>
     </item>
   </channel>
 </rss>

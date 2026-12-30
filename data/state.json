@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-29T06:13:29Z",
+  "last_checked": "2026-12-30T05:19:36Z",
   "repos": {
     "addyosmani-agent-skills": {
       "repo": "addyosmani/agent-skills",
       "branch": "main",
       "category": "engineering",
       "license_note": "MIT",
-      "last_checked": "2026-12-23T05:03:36Z",
-      "last_updated": "2026-12-22T22:03:08Z",
-      "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "last_checked": "2026-12-30T05:19:36Z",
+      "last_updated": "2026-12-30T03:28:34Z",
+      "head_sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
       "status": "ok",
       "error": null,
       "skills": {
@@ -32,10 +32,10 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/ci-cd-and-automation/SKILL.md": {
-          "sha": "4518d187e608e30df5c3d891bce34063c0296cd4",
+          "sha": "1c6a887c1ca22142e5209c6ea0272ee34e348f5b",
           "name": "ci-cd-and-automation",
           "description": "Automates CI/CD pipeline setup. Use when setting up or modifying build and deployment pipelines. Use when you need to automate quality gates, configure test runners in CI, or establish deployment strategies.",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/code-review-and-quality/SKILL.md": {
           "sha": "24607e441094e345150cdf714bc86c11f928d987",
@@ -44,16 +44,16 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/code-simplification/SKILL.md": {
-          "sha": "c4f794aa3fc63ea041989b30be7a3887c79c53ed",
+          "sha": "1ddd9d0529c375bfa6b9132477d417ebd26ba4b1",
           "name": "code-simplification",
           "description": "Simplifies code for clarity. Use when refactoring code for clarity without changing behavior. Use when code works but is harder to read, maintain, or extend than it should be. Use when reviewing code that has accumulated unnecessary complexity. Use when asked…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/constraint-driven-development/SKILL.md": {
-          "sha": "843ed4533ca6a2a45538df7ca5130660aa98e4cb",
+          "sha": "1d2adf426243d022da86f3841d4e4875c8370bf6",
           "name": "constraint-driven-development",
           "description": "Establishes a project's quality bar as a written contract and stops agents quietly lowering it. Interviews the user on which dimensions matter, supplies sane default thresholds when they have no number in mind, records everything in CONSTRAINTS.md, and watche…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/context-engineering/SKILL.md": {
           "sha": "7c8084e595107679326e5beed531f2cd3a1a8b84",
@@ -62,10 +62,10 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/debugging-and-error-recovery/SKILL.md": {
-          "sha": "cd94378e451f46a1a51469c82047b8e72d232247",
+          "sha": "cd106b8f1e226990967a1a65f927de1e615dcd3d",
           "name": "debugging-and-error-recovery",
           "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic app…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/deprecation-and-migration/SKILL.md": {
           "sha": "ac1e80383829f741b2f50b1f643ef799a5cb98f2",
@@ -86,10 +86,10 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/frontend-ui-engineering/SKILL.md": {
-          "sha": "c5ec02757954ef063fbe312a6dfd4f983f80e1f5",
+          "sha": "e6822e647302ddc06ed55f2957e7bd5ceee912dc",
           "name": "frontend-ui-engineering",
           "description": "Builds production-quality, accessible, responsive user-facing UIs. Use when building or modifying interfaces and pages, creating components, implementing layouts, meeting WCAG accessibility requirements, managing state, or when the output needs to look and fe…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/git-workflow-and-versioning/SKILL.md": {
           "sha": "29032bb413f69037f13a3a0c1b0ecea2336be514",
@@ -134,10 +134,10 @@
           "last_updated": "2026-12-19T18:46:24Z"
         },
         "skills/security-and-hardening/SKILL.md": {
-          "sha": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
+          "sha": "c467d76c268feaeb93ab78d37c9cb5fe6ebad68b",
           "name": "security-and-hardening",
           "description": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building…",
-          "last_updated": "2026-12-19T18:46:24Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/shipping-and-launch/SKILL.md": {
           "sha": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
@@ -158,10 +158,10 @@
           "last_updated": "2026-12-22T22:03:08Z"
         },
         "skills/test-driven-development/SKILL.md": {
-          "sha": "1c0ff2efc21f4a9bd91c17ae45ee669787235826",
+          "sha": "08f5089f56699b921ee2648cbded5a5f9ffd200e",
           "name": "test-driven-development",
           "description": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing function…",
-          "last_updated": "2026-12-22T22:03:08Z"
+          "last_updated": "2026-12-30T03:28:34Z"
         },
         "skills/using-agent-skills/SKILL.md": {
           "sha": "30e644445003bb0a73cd38965ca8f11166333734",
@@ -445,9 +445,9 @@
       "branch": "main",
       "category": "official",
       "license_note": "Apache-2.0",
-      "last_checked": "2026-12-29T06:13:29Z",
-      "last_updated": "2026-12-28T21:48:47Z",
-      "head_sha": "ecdd166e795623cab30a97e4dcda8ea1bdf9c812",
+      "last_checked": "2026-12-30T05:19:36Z",
+      "last_updated": "2026-12-29T20:16:03Z",
+      "head_sha": "aa26401c87c91299c5482fe141509b6f802979a5",
       "status": "ok",
       "error": null,
       "skills": {
@@ -980,10 +980,10 @@
           "last_updated": "2026-12-23T16:03:30Z"
         },
         "skills/cloud/cloud-network-insights/SKILL.md": {
-          "sha": "c885d6a211349523c8282811c42b1a0620490d4d",
+          "sha": "e27289672ff07f08138863deb27ccfebaf885957",
           "name": "cloud-network-insights",
           "description": "Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…",
-          "last_updated": "2026-12-26T20:06:27Z"
+          "last_updated": "2026-12-29T20:16:03Z"
         },
         "skills/cloud/cloud-operator-admin-setup/SKILL.md": {
           "sha": "591cb388e7b24827ea380e4184f33b038d9bde66",
