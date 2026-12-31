@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_checked": "2026-12-30T05:19:36Z",
+  "last_checked": "2026-12-31T05:21:53Z",
   "repos": {
     "addyosmani-agent-skills": {
       "repo": "addyosmani/agent-skills",
@@ -309,23 +309,23 @@
       "branch": "main",
       "category": "engineering",
       "license_note": "MIT",
-      "last_checked": "2026-12-22T10:15:52Z",
-      "last_updated": "2026-12-19T23:47:45Z",
-      "head_sha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+      "last_checked": "2026-12-31T05:21:53Z",
+      "last_updated": "2026-12-30T14:41:50Z",
+      "head_sha": "4440bf266fc1958ed52729e830c0c9139f6dbfc3",
       "status": "ok",
       "error": null,
       "skills": {
         "SKILL.md": {
-          "sha": "64965f62df71424f22830047a1914f0c228de207",
+          "sha": "d96f09988c566db5e7eb7fbdcaaae5692c9535e8",
           "name": "humanizer",
           "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, s…",
-          "last_updated": "2026-12-19T23:47:45Z"
+          "last_updated": "2026-12-30T14:41:50Z"
         },
         "skills/humanizer/SKILL.md": {
-          "sha": "64965f62df71424f22830047a1914f0c228de207",
+          "sha": "d96f09988c566db5e7eb7fbdcaaae5692c9535e8",
           "name": "humanizer",
           "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, s…",
-          "last_updated": "2026-12-19T23:47:45Z"
+          "last_updated": "2026-12-30T14:41:50Z"
         }
       }
     },
@@ -445,9 +445,9 @@
       "branch": "main",
       "category": "official",
       "license_note": "Apache-2.0",
-      "last_checked": "2026-12-30T05:19:36Z",
-      "last_updated": "2026-12-29T20:16:03Z",
-      "head_sha": "aa26401c87c91299c5482fe141509b6f802979a5",
+      "last_checked": "2026-12-31T05:21:53Z",
+      "last_updated": "2026-12-31T00:07:34Z",
+      "head_sha": "6b178b3d204f26def0ba36df99090e288b3ed469",
       "status": "ok",
       "error": null,
       "skills": {
@@ -684,6 +684,12 @@
           "name": "agent-platform-rag-engine-management",
           "description": "Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files, inspecting a corpus, retrieving contexts, or generating content grounded in a RAG corpus. Do not use for stand…",
           "last_updated": "2026-12-21T21:55:24Z"
+        },
+        "skills/cloud/agent-platform-semantic-governance/SKILL.md": {
+          "sha": "ca5a8b1b2916f1ae4844f6ce865d6b1b99b991b4",
+          "name": "agent-platform-semantic-governance",
+          "description": "Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extension: the policy engine and its networking, natural-language governance policies, MCP server registration, dry-run…",
+          "last_updated": "2026-12-31T00:07:34Z"
         },
         "skills/cloud/agent-platform-skill-registry/SKILL.md": {
           "sha": "d6b1460f3918f94f1c991cc85402823ac32e142f",
@@ -980,10 +986,10 @@
           "last_updated": "2026-12-23T16:03:30Z"
         },
         "skills/cloud/cloud-network-insights/SKILL.md": {
-          "sha": "e27289672ff07f08138863deb27ccfebaf885957",
+          "sha": "4b2a77d68a3dd68dbe90005da66acdc4b574eef0",
           "name": "cloud-network-insights",
           "description": "Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…",
-          "last_updated": "2026-12-29T20:16:03Z"
+          "last_updated": "2026-12-31T00:07:34Z"
         },
         "skills/cloud/cloud-operator-admin-setup/SKILL.md": {
           "sha": "591cb388e7b24827ea380e4184f33b038d9bde66",
@@ -1532,10 +1538,10 @@
           "last_updated": "2026-12-21T21:55:24Z"
         },
         "skills/cloud/google-cloud-networking-observability/SKILL.md": {
-          "sha": "fda31fc59b4bbd9e138845b979c0cc07bed74eaf",
+          "sha": "e8ecad1161343d39a69127f4ceace2e6ffd01897",
           "name": "google-cloud-networking-observability",
           "description": "Investigates Google Cloud networking issues using Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL certificates, Cloud DNS…",
-          "last_updated": "2026-12-27T06:04:20Z"
+          "last_updated": "2026-12-31T00:07:34Z"
         },
         "skills/cloud/google-cloud-recipe-auth/SKILL.md": {
           "sha": "ccab69240732e08494c6db8f377f1377810df8cd",
@@ -4078,17 +4084,17 @@
       "branch": "main",
       "category": "research",
       "license_note": "MIT",
-      "last_checked": "2026-12-22T10:15:52Z",
-      "last_updated": "2026-12-21T14:21:05Z",
-      "head_sha": "d95277f2d684b4004383158cd71772e82dfd5cdb",
+      "last_checked": "2026-12-31T05:21:53Z",
+      "last_updated": "2026-12-30T17:14:07Z",
+      "head_sha": "9b89f81a79a0669066d2fcb3345424435c377040",
       "status": "ok",
       "error": null,
       "skills": {
         "skills/last30days/SKILL.md": {
-          "sha": "d76fc309e5a21b2589f1286b2d8fbea7c6b2010a",
+          "sha": "91012c95a7a33cb04382c0e9f722bff607557a5d",
           "name": "last30days",
           "description": "Research the last 30 days; doctor diagnoses broken sources.",
-          "last_updated": "2026-12-21T14:21:05Z"
+          "last_updated": "2026-12-30T17:14:07Z"
         }
       }
     },

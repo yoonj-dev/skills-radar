@@ -6,7 +6,55 @@
     <description>Daily SKILL.md changelog across official and community AI agent skill repositories.</description>
     <language>ko</language>
     <atom:link href="https://skills.on-tap.xyz/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 05:19:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:21:53 +0000</lastBuildDate>
+    <item>
+      <title>[UPDATED] google/skills · google-cloud-networking-observability</title>
+      <link>https://github.com/google/skills/compare/aa26401c87c9...6b178b3d204f</link>
+      <guid isPermaLink="false">skills-radar:a10ae0205bfc</guid>
+      <pubDate>Thu, 31 Dec 2026 00:07:34 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/google-cloud-networking-observability/SKILL.md — Investigates Google Cloud networking issues using Google Cloud logs, metrics, and control-plane diagnostics. Use when troubleshooting Cloud Load Balancing, Cloud CDN (caching, Signed URLs, backend buckets), Certificate Manager and SSL certificates, Cloud DNS…</description>
+    </item>
+    <item>
+      <title>[UPDATED] google/skills · cloud-network-insights</title>
+      <link>https://github.com/google/skills/compare/aa26401c87c9...6b178b3d204f</link>
+      <guid isPermaLink="false">skills-radar:18a87029afea</guid>
+      <pubDate>Thu, 31 Dec 2026 00:07:34 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/cloud-network-insights/SKILL.md — Guides and automates setup, onboarding, synthetic monitoring operations, and cleanup for Cloud Network Insights in Google Cloud and Broadcom AppNeta. Use when enabling Cloud Network Insights, deploying or troubleshooting Monitoring Points across cloud and on-…</description>
+    </item>
+    <item>
+      <title>[ADDED] google/skills · agent-platform-semantic-governance</title>
+      <link>https://github.com/google/skills/compare/aa26401c87c9...6b178b3d204f</link>
+      <guid isPermaLink="false">skills-radar:84782266a3af</guid>
+      <pubDate>Thu, 31 Dec 2026 00:07:34 +0000</pubDate>
+      <category>official</category>
+      <description>skills/cloud/agent-platform-semantic-governance/SKILL.md — Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extension: the policy engine and its networking, natural-language governance policies, MCP server registration, dry-run…</description>
+    </item>
+    <item>
+      <title>[UPDATED] mvanhorn/last30days-skill · last30days</title>
+      <link>https://github.com/mvanhorn/last30days-skill/compare/d95277f2d684...9b89f81a79a0</link>
+      <guid isPermaLink="false">skills-radar:8cea99dc7afc</guid>
+      <pubDate>Wed, 30 Dec 2026 17:14:07 +0000</pubDate>
+      <category>research</category>
+      <description>skills/last30days/SKILL.md — Research the last 30 days; doctor diagnoses broken sources.</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/compare/772ddef05eac...4440bf266fc1</link>
+      <guid isPermaLink="false">skills-radar:b74fcb8e55ad</guid>
+      <pubDate>Wed, 30 Dec 2026 14:41:50 +0000</pubDate>
+      <category>engineering</category>
+      <description>skills/humanizer/SKILL.md — Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, s…</description>
+    </item>
+    <item>
+      <title>[UPDATED] blader/humanizer · humanizer</title>
+      <link>https://github.com/blader/humanizer/compare/772ddef05eac...4440bf266fc1</link>
+      <guid isPermaLink="false">skills-radar:d35bf07aa7f4</guid>
+      <pubDate>Wed, 30 Dec 2026 14:41:50 +0000</pubDate>
+      <category>engineering</category>
+      <description>SKILL.md — Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, s…</description>
+    </item>
     <item>
       <title>[UPDATED] addyosmani/agent-skills · test-driven-development</title>
       <link>https://github.com/addyosmani/agent-skills/compare/702dac3bb228...abeb209c43eb</link>
@@ -358,54 +406,6 @@
       <pubDate>Mon, 21 Dec 2026 08:51:43 +0000</pubDate>
       <category>official</category>
       <description>skills/research-visuals/SKILL.md — Merge pull request #10 from google-gemini/add-research-visuals</description>
-    </item>
-    <item>
-      <title>[UPDATED] blader/humanizer · humanizer</title>
-      <link>https://github.com/blader/humanizer/commit/772ddef05eaca885ea74a24eb3ff56c96a200a3b</link>
-      <guid isPermaLink="false">skills-radar:9a1d108c0372</guid>
-      <pubDate>Sat, 19 Dec 2026 23:47:45 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/humanizer/SKILL.md — Merge pull request #394 from blader/release-v5.0.2</description>
-    </item>
-    <item>
-      <title>[UPDATED] blader/humanizer · humanizer</title>
-      <link>https://github.com/blader/humanizer/commit/772ddef05eaca885ea74a24eb3ff56c96a200a3b</link>
-      <guid isPermaLink="false">skills-radar:c3aa8e99c5d2</guid>
-      <pubDate>Sat, 19 Dec 2026 23:47:45 +0000</pubDate>
-      <category>engineering</category>
-      <description>SKILL.md — Merge pull request #394 from blader/release-v5.0.2</description>
-    </item>
-    <item>
-      <title>[UPDATED] blader/humanizer · humanizer</title>
-      <link>https://github.com/blader/humanizer/commit/0c6cec54e991838dec02f94cb796f219489ecaab</link>
-      <guid isPermaLink="false">skills-radar:e6b5b1e191bd</guid>
-      <pubDate>Sat, 19 Dec 2026 23:47:07 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/humanizer/SKILL.md — Release Humanizer 5.0.2</description>
-    </item>
-    <item>
-      <title>[UPDATED] blader/humanizer · humanizer</title>
-      <link>https://github.com/blader/humanizer/commit/0c6cec54e991838dec02f94cb796f219489ecaab</link>
-      <guid isPermaLink="false">skills-radar:e412e3041cf9</guid>
-      <pubDate>Sat, 19 Dec 2026 23:47:07 +0000</pubDate>
-      <category>engineering</category>
-      <description>SKILL.md — Release Humanizer 5.0.2</description>
-    </item>
-    <item>
-      <title>[UPDATED] blader/humanizer · humanizer</title>
-      <link>https://github.com/blader/humanizer/commit/f71fb82485eea4b8c4ba046d18578fe780f5fc04</link>
-      <guid isPermaLink="false">skills-radar:38826d07c13f</guid>
-      <pubDate>Sat, 19 Dec 2026 22:56:28 +0000</pubDate>
-      <category>engineering</category>
-      <description>skills/humanizer/SKILL.md — Merge pull request #392 from blader/release-v5.0.1</description>
-    </item>
-    <item>
-      <title>[UPDATED] blader/humanizer · humanizer</title>
-      <link>https://github.com/blader/humanizer/commit/f71fb82485eea4b8c4ba046d18578fe780f5fc04</link>
-      <guid isPermaLink="false">skills-radar:30d3db2c7472</guid>
-      <pubDate>Sat, 19 Dec 2026 22:56:28 +0000</pubDate>
-      <category>engineering</category>
-      <description>SKILL.md — Merge pull request #392 from blader/release-v5.0.1</description>
     </item>
   </channel>
 </rss>
